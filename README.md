@@ -1,5 +1,5 @@
 # Luís Morais
 
-Competitive programmer and Computer Science student at FCUP (University of Porto).
+Computer Science student at FCUP (University of Porto) and competitive programmer.
 
 - Codeforces: [luismorais](https://codeforces.com/profile/luismorais)
